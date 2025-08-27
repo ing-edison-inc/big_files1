@@ -1,0 +1,17 @@
+version: "3.9"
+services:
+  db:
+    image: mysql:8.0
+    container_name: mysql_demo_ventas
+    environment:
+      MYSQL_ROOT_PASSWORD: edison1980
+      MYSQL_DATABASE: demo_ventas
+      MYSQL_USER: root
+      MYSQL_PASSWORD: edison1980
+    ports:
+      - "3307:3306"   # usar 3307 en el host para evitar conflictos
+    volumes:
+      - dbdata:/var/lib/mysql
+volumes:
+  dbdata:
+ 
